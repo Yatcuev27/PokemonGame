@@ -1,0 +1,4485 @@
+fileFormatVersion: 2
+guid: 875bbdabbdbc41a4b90fa7969f650fc0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2351
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1314b8630e7d3834c9afa6391af2bbad
+      internalID: -335298048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 2351
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3918345b885fa4499a58c9872ef910a
+      internalID: -631378710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_2
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 2351
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd3aec78cc03af49bc97b1b60b5cc84
+      internalID: 1163740768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_3
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 2351
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef7f21e62fdd814b8b37e8be7c0222c
+      internalID: -166097805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_4
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2360
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3661575b99f1640b24f7d9a8d4d119
+      internalID: -861648100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_5
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 2359
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7a06642fc0ca84cae45f9923751289
+      internalID: 483115008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_6
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 2351
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1a8e437bd6a04140a127aaa65ae54f3
+      internalID: -758456647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 2351
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff17b0f61a30ba47bfa7b5ec33d74e8
+      internalID: -1100917681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_8
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 2351
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b88d2eff95297e4887cb53cb0c618b5
+      internalID: -339595484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_9
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 2351
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0571f6bb672b0dc43943e8861dbbfbe6
+      internalID: -2040381496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_10
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 2361
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 470577c66af68744cbd68c6d877bc813
+      internalID: 699748566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_11
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 2359
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5e9d70939ca89419af830624a38df6
+      internalID: 239928111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_13
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 2357
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21410d32844536341a35131fb3189018
+      internalID: -1618070428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_14
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 2357
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0010b9a56ca6bc642a0e67bee1696e5a
+      internalID: 1222366882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_15
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 2348
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55bcd6278f076054b924662439c8b4ab
+      internalID: 799119397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_16
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 2348
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae7488e24cf74f04b8ba009bd53a11b3
+      internalID: -299821828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_17
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 2348
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c31d10777fe20964496a1dd0f21ce330
+      internalID: 780463360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_18
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 2348
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af736d0e0ebf7624381695c4ed8a5bf3
+      internalID: 601918411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_19
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2361
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b631627f204a644ac5f1c66b6684fc
+      internalID: -1299336862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_20
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 2355
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd312b014c396545954749509e67a2c
+      internalID: 155399900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_21
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 2344
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff0977d84e55074daba34eb36439832
+      internalID: -645572398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_22
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 2336
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc768cf84150bfe4c870abc2edfea6f5
+      internalID: 735909775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_23
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 2336
+        width: 72
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 094afab249d8dec4082990d2f039c2c7
+      internalID: 1683578347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_24
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2266
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5446068a632a6b54aaad3a9b8a78d551
+      internalID: 34383685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_25
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2266
+        width: 54
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fcb4ca96a28984478afbd3280dd74c8
+      internalID: -483382232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_26
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2266
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b66abe8ebb16d4ab001dcc86767302
+      internalID: 1709239293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_27
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2266
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f660eedf8633a39498d128b1f5f8e6aa
+      internalID: -161589167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_28
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2279
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2505d0699cc632741b29f7534d544b69
+      internalID: 507072234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_29
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2280
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ff258ca9dbb514e962941c723b1b46
+      internalID: 207795166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_30
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2262
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1106d40c134b5254b9cd059edef39693
+      internalID: 1526336726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_31
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2262
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbef8f8f82ab7a64a8f2748c25bad7b9
+      internalID: -342476097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_32
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 2262
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f2514383caf64a4e83aa98805dbe745
+      internalID: 1795475282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_33
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 2262
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 113ba561830b42b41a7265007ebc257c
+      internalID: -631603737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_34
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 2280
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96505643b0041c74ca2d23d0eea51f44
+      internalID: -267351796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_35
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 2282
+        width: 55
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db23b475f95275b458fa4d8174c5eb7e
+      internalID: -861829624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_36
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 2262
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d11b4a8a9953f94ca16c9bac23c2d9c
+      internalID: 763777146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_37
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 2262
+        width: 59
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66cf5165abd13a04282e56db60138459
+      internalID: 1070809672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_38
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 2262
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f959048a6269d842be7ac9cf4b0d0a9
+      internalID: 407420283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_39
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 2262
+        width: 59
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f477309160fe0042b14c8891dec5da9
+      internalID: 1653959383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_40
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 2285
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf4bd203c47a81a449d03acc65cc9c83
+      internalID: -1097071823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_41
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 2286
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec6f440823c93374e9c5e8ae5876bbc7
+      internalID: 1615580007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_42
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 2268
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2940048b5bbcc4287ce8ddbda77979
+      internalID: 1307244716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_43
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 2268
+        width: 58
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d759024df7e52ab4fae037a21875d6d9
+      internalID: -1985219124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_44
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 2268
+        width: 58
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7cb6540126fe0148903de64bd793f5a
+      internalID: 1020728539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_45
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 2268
+        width: 58
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8f7eeb9ec24a49459ccd127df03af6a
+      internalID: -286450610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_46
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 2279
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e0e097b79114b46a27f8004b72c7d7
+      internalID: 18046073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_47
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 2279
+        width: 57
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 379a3302944f51d4b9148167c91e279c
+      internalID: 253460837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_90
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 2116
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de01c1c78531bf4db2d532415588026
+      internalID: -483926984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_91
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 2116
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0497e9aab28217d47b10cb1e8c62f2ef
+      internalID: 1039522480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_96
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 2011
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f0bc4765b316a498ddb6c254150a44
+      internalID: 865272355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_143
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1759
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ffff7be0feeaf240b77b56e756f1115
+      internalID: 812612083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_160
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1634
+        width: 61
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b3a1f26b43de584c8231b2c62ed9738
+      internalID: -643918613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_214
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1423
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795cfcda01fae4a42846c907ef985470
+      internalID: -102842713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_220
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1247
+        width: 258
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4733a60584ed3448db0fce44e329d5
+      internalID: -676200089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_233
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1032
+        width: 514
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1fd69957b0241143bbf4956689faa96
+      internalID: -1929249044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_234
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1191
+        width: 89
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3a382bd3bf4db841bba0b0c3b20a20d
+      internalID: -302648791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_235
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1198
+        width: 78
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c910ae8bb005343a662d63b2ad5000
+      internalID: 1129112829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_236
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 1192
+        width: 99
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02df13de069defb46bb2b0bc1c865960
+      internalID: 1243606335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_237
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1201
+        width: 76
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c301b3bf21a07be4cac35f258b54aae1
+      internalID: -1604118630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_238
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1196
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd6e9878bff3f7b47953d4ca9d2babe8
+      internalID: 1738977301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_239
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1196
+        width: 75
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f48eac84e937b41953747bea22bd41
+      internalID: -1258715224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_240
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1196
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b969193e4a8eb2749831a7223af213e7
+      internalID: 1125258653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_241
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 1196
+        width: 75
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0a3b9228139d6047be88c40fcb3719a
+      internalID: -767716702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_242
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1181
+        width: 91
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f1b8e73912cd76418c0bc17c356f9e9
+      internalID: -821624544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_243
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1194
+        width: 70
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13dec40af100bd42ad850f52d1287e9
+      internalID: -1301614375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_244
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1181
+        width: 92
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2e27c3811444e45b5b1e4f12f46d75
+      internalID: 1780082961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_245
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1194
+        width: 70
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2d24771987cd0c4aa35170a324b9a95
+      internalID: 1839966972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_246
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1043
+        width: 84
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd25b335aebadf4ebb89addd69394da
+      internalID: 203412391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_247
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1048
+        width: 108
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1376c03c3bec364a921f88ed7edaa2f
+      internalID: 1818018017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_248
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 1046
+        width: 81
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9afeefc98e9dfcf49a34b189c60fb8e9
+      internalID: 362136412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_249
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1046
+        width: 99
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4bf03afbc0163745a61f27448e5139d
+      internalID: -1068843384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_250
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1051
+        width: 71
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09e1df1c249ddfc4e8f3300ec401d707
+      internalID: -1167441064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_251
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1051
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3235ad580e0a7134b9a64eae925808da
+      internalID: 431727817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_252
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1038
+        width: 74
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53210425e19e11247bf7f769de084c0e
+      internalID: 637907113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_253
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1046
+        width: 75
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec7488828d354748956e718ff9e869c
+      internalID: -1683972755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_254
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 1046
+        width: 73
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54c9ecadaa4ab304ab01116bbb23dba4
+      internalID: 203367850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_255
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 1049
+        width: 75
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e032280198acb64e8691712f0fcb2ca
+      internalID: 1882460822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_256
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1031
+        width: 95
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f02b642e34e764e8d8d90e365a5e2f
+      internalID: 1741085714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_257
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1031
+        width: 95
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1b661b8ddb084c44a997144e8b8169a
+      internalID: 1006085173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_258
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 1024
+        width: 99
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a3b124690f3c34b8e9a5168cf871da
+      internalID: -216544952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_259
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 1020
+        width: 112
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d45d53ccfdeb9a646b7e340c0b250f97
+      internalID: 709433176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_260
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 1011
+        width: 121
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e255a2d69225ea4191f45e410cda5fd
+      internalID: -1260465281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_261
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 784
+        width: 514
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd5030720da89384988a44096efe5447
+      internalID: 1103860455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_262
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 899
+        width: 84
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac24c6e72333c11489105a497c0d210c
+      internalID: -861910321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_263
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 905
+        width: 108
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b3a1460c19d59d4d8d509c5d22fade1
+      internalID: -2003556600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_264
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 902
+        width: 81
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bba2e61e44c4284a80fad19ceb87475
+      internalID: -510837585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_265
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 902
+        width: 99
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2872856e3ad4015439dcfc65601a5c83
+      internalID: 178412664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_266
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 907
+        width: 71
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9daeea842a70cfa45ae854811538c139
+      internalID: 1919343639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_267
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 907
+        width: 90
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5026f0cd23da9046806c5c961e806be
+      internalID: 1490278796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_268
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 894
+        width: 74
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b1335050a51ac4b9f9b66fc44580a3
+      internalID: 273211577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_269
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 902
+        width: 75
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e17d2f4ea32bc4183a0a9534853245
+      internalID: 1698317972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_270
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 902
+        width: 73
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce3821c4c5bc614db44ab1df7c316f0
+      internalID: -519417189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_271
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 905
+        width: 75
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf380f0d038abd40bd21c96448905ba
+      internalID: -1732635040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_272
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 885
+        width: 93
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1375f94f5c96034cbe528ec22de631a
+      internalID: 861680686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_273
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 878
+        width: 75
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31caf8261412f2b4c95ced1ed1ce4fcc
+      internalID: -806394201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_274
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 895
+        width: 91
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d6904517801b98488acafe74e4e25e3
+      internalID: -314151428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_275
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 896
+        width: 75
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bc18971c8ab6ba4a8f564320ebb5251
+      internalID: 814352279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_276
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 896
+        width: 75
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 742bfb2a03255dc44a7e37b1a6fb1a29
+      internalID: 123897701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_277
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 896
+        width: 77
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e63208f1a0ea8f74ba3dbdd6557184eb
+      internalID: -691040690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_278
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 896
+        width: 75
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28bc31cf31fa60543a844afa30b15e1d
+      internalID: 2016095709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_279
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 891
+        width: 86
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e11ca0353b053842a9cee44154a1341
+      internalID: -1037475064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_280
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 728
+        width: 81
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d3679a8cd2e9ce4eb7e0a20a7623dbe
+      internalID: -2074678395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_281
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 728
+        width: 80
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c194aab8b250342b9bc39c7a9041ea
+      internalID: 1069976125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_282
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 735
+        width: 127
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d053852af0ed0469ab0987838c8efc
+      internalID: -299890772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_283
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 732
+        width: 88
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb8a63b060141d468a5e8e20af3d832
+      internalID: -1382223564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_284
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 742
+        width: 72
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1bd34ed84632bb4ebdfc1cac0f7b067
+      internalID: 788060912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_285
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 741
+        width: 73
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 116d6a011e7b0624a80dbb5955a8b596
+      internalID: -1343386341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_286
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 762
+        width: 85
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc20865a20b36594ebc6560c53b4d92c
+      internalID: -711150814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_287
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 755
+        width: 67
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b78113cf21a23e41bdf163a323df5ba
+      internalID: -1260732493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_288
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 755
+        width: 72
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf5bc32b3d51d74bb70762e63146759
+      internalID: 1899779283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_289
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 735
+        width: 158
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28fa3a5084c5e7648945f254d0bb71c4
+      internalID: 1105346951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_290
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 623
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ebd4487a8ffef4b87cb0d34bf5994d
+      internalID: -1503032861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_291
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 620
+        width: 95
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fe68e39c42e3624e8985899dc258772
+      internalID: 1285572060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_292
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 623
+        width: 72
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3354900c9529a1846b1b05b5d34d2e43
+      internalID: -1220428163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_293
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 609
+        width: 93
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2985df282705e3c479ad42b9285c55c1
+      internalID: -58708511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_294
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 636
+        width: 74
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e282d96a9e54f86488c77e236816e22a
+      internalID: -1113481607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_295
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 639
+        width: 90
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6525720d6e14e7489c753f3ea4954e2
+      internalID: 99109044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_296
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 623
+        width: 74
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75cf0fc4da36fb64fbc389605a0e7b45
+      internalID: -1787298728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_297
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 623
+        width: 88
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de771eeb57de954cac2f80b5b0c8651
+      internalID: 385018886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_298
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 637
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0cf7acd2bfe69248926ecc35b96dbea
+      internalID: -618904381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_299
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 636
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8deea2d04877eb45b40a56668f1904e
+      internalID: -1540512445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_300
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 623
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26515085e0ce0464096b72445a027804
+      internalID: -1733602623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_301
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 623
+        width: 82
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9cad8b8b3dcf4a4b81c44cfdbb792ca
+      internalID: -975664480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_302
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 641
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14956d28fd4edd14fa06ad80aae1882c
+      internalID: 672375211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_303
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 639
+        width: 65
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 760d4cff3dfad0145aa83bacc6286baf
+      internalID: 2000297189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_304
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 649
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ef3a89fa9ca374d97dbba8f357eb75
+      internalID: -1270850560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_305
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 640
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d575fb993116249aea98a20fe35673
+      internalID: -263360548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_306
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 632
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62d50b72e2385cd4fbcf452e833d38c2
+      internalID: 2017031883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_307
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 628
+        width: 65
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102d527996cc03442a0a7a23ae6c5e27
+      internalID: -1304553132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_308
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 639
+        width: 81
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42be610da22341540ac9e9f0af9b5db5
+      internalID: -1527910284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_309
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 639
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5782bb00c5b0048bc55ec94f1ed15e
+      internalID: 1624727558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_310
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 639
+        width: 65
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f96baf0a1e8a8ab4ba20dd91ffaf8dc3
+      internalID: 1110664850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_311
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 639
+        width: 81
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c9045358fa6dcb4d8c8e4ff4532dc90
+      internalID: 2132325507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_312
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 623
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59a9d0c9df6df324b8bb4202c259e98d
+      internalID: -1639845209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_313
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 623
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe10fa8201dff4408be57f26c28d063
+      internalID: 92591618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_314
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 623
+        width: 62
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a9b1a16dae23dc49b22641fe8f5a494
+      internalID: 821283601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_315
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 623
+        width: 79
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86165990c40e02244b63f266c0b4c8ea
+      internalID: -306994292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_316
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 623
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ade8c77677408f41862d79708f03445
+      internalID: 453847397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_317
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 623
+        width: 62
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36d18c5043e094345a391e44a9b93a9f
+      internalID: -768922608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_318
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 623
+        width: 61
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7528e8287c1742248981f95b9b580226
+      internalID: 249145069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_319
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 623
+        width: 61
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f9ee0db63d69b54f87038907f7ccc0f
+      internalID: 2021685946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_320
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 622
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf3385b55ec8a354e8b6282cf9679b6c
+      internalID: -1164357517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_321
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 622
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 205a2fa8d2b677d44a96b59a821ad06f
+      internalID: -1559359861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_322
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 622
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa79fb6771808204fb30613231f01736
+      internalID: 130268172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_323
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 622
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80204eb57cd31904b96d8e45cf4cdfe1
+      internalID: 1180015716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_324
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 622
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7a0faceb9b8314ca55d2f559b06b6e
+      internalID: 1240742977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_325
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 622
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aa63a000ce81e24590b207a27cdfe50
+      internalID: -1629287546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_326
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 620
+        width: 74
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97891e2ead422224b9c2a12b627b853f
+      internalID: -626032786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_327
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 620
+        width: 58
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c534c6d6121977f4bb9cf9a72d22b058
+      internalID: 1796879416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_328
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 620
+        width: 74
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab48196eb58fad745992b8caf097d658
+      internalID: -283159793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_329
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 609
+        width: 51
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c3a91133617a1478664ea7a608b8c3
+      internalID: 618717732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_330
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 428
+        width: 103
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d0e27f7b21613743a7579297bb4536b
+      internalID: -1143628620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_331
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 446
+        width: 119
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e27f855eb7cd86a4bb38f7a701d1512d
+      internalID: 826562010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_332
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 439
+        width: 109
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a28a5fe35f4db7e418c18f6b47d0521c
+      internalID: 1230893462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_333
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 432
+        width: 162
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d29eea51f6be8834ebf78a295897246b
+      internalID: 1927247381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_334
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 441
+        width: 131
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad025aef9e9a4004fac5b70c14b4b914
+      internalID: -801096687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_335
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 446
+        width: 97
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4faf619a8b0ed0646bcda2f98a5ad350
+      internalID: 1043550842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_336
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 461
+        width: 119
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ecd4b628902e9c4d85438672997cd56
+      internalID: 859258900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_337
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 441
+        width: 116
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c91e3822793fd946918e59f1da2818f
+      internalID: 1126235453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_338
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 448
+        width: 134
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7955bcb9bd96147913b65d3314e1e7
+      internalID: -737311640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_339
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 442
+        width: 143
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63a9a4d33944e794b934a891a345f47b
+      internalID: -1969068016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_340
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 348
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c90f3258a29f8a549a43a37692e9f7ca
+      internalID: 1555598290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_341
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 309
+        width: 107
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef3fa75eebed02c4c9a38862547e07eb
+      internalID: -73432367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_342
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 84
+        width: 119
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a81bab058ee12474082bbd37795bbfa7
+      internalID: 205828461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_343
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 334
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b62577cdddb64bd4498270a6f101e14a
+      internalID: -628771943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_344
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 116
+        width: 94
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a9394287acce9844ac5163fc170c988
+      internalID: 1886399141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_345
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 129
+        width: 76
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 334ed53404e6d984e932383e3b3f2c83
+      internalID: 847684290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_346
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 121
+        width: 152
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd2efcc4cc679c41afc772db437d3b3
+      internalID: 1052738331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_347
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 189
+        width: 220
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f433f47c3da9de44c8e1599d8646b236
+      internalID: -1699846524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_348
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 107
+        width: 103
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 007a5705d159d4d48a79e2bd8557c654
+      internalID: 1795570629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_349
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 112
+        width: 118
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46621e7ec10f9324b9858278a2a4779b
+      internalID: 1420658685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_350
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 110
+        width: 194
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db012728692f4cd4392b56832e7daf51
+      internalID: 1458317810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_351
+      rect:
+        serializedVersion: 2
+        x: 2104
+        y: 146
+        width: 106
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1b2d906eb7597409fa8191b0561087
+      internalID: -706055364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_352
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 150
+        width: 178
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f5754c99a6595b41a3704dd3d9bdd1b
+      internalID: -31337145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_353
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 177
+        width: 108
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c769237e5f916654bb32fb3c7fccc414
+      internalID: -1894305999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_354
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 191
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 585a23f03097fd9458387b1c593b1b00
+      internalID: -1805236410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_355
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 156
+        width: 131
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c1caff1143b324f9851f1eaeab7ae3
+      internalID: -418070043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_356
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 179
+        width: 119
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0d43015a1a8b0249a6247d81554d2e1
+      internalID: -475361856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 2349
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d29c4d7971eac54e9a8e8e5bce55d0c
+      internalID: -1301770274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_357
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 2349
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed2d64fd9a0d4b41a0eafd51812454b
+      internalID: 1143808840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_358
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 2349
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38bcbc2a91482004d8756d6a3cd266fe
+      internalID: 255175660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_359
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 2349
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d6062c2e1155fc4b9fdfa94babe241b
+      internalID: -898473502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_360
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 2344
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b129827df130b24282366d364562ad0
+      internalID: -908884835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_361
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 2344
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a3d16b4437a15f49a2787da3875568c
+      internalID: 1604124727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_362
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 2344
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49fe9d2aaba391b48b91c87eb71a750f
+      internalID: -267653763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_363
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 2344
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63ceb8e704e30f84fa6a1f8879054244
+      internalID: 1421410722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_364
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 2344
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11455ac413616d24bb4a8aa1e668bbf8
+      internalID: 425272821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_365
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 2344
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d8649c27478344ca69af9c7c3168af
+      internalID: 943096031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_366
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 2344
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5823dcede7897c439dcbdab4501c96d
+      internalID: -512473676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_367
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 2344
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fbc8dddbe821b846953749487fbde04
+      internalID: -1956985064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_0: -335298048
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_1: -631378710
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_10: 699748566
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_100: 231508682
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_101: 915714535
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_102: 1320700546
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_103: -2056485687
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_104: 365210525
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_105: -1029770655
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_106: -393877877
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_107: -2107377613
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_108: -1349523136
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_109: -1030738650
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_11: 239928111
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_110: 935274760
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_111: -649083834
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_112: -1112956942
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_113: -2012939378
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_114: -598737614
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_115: 500596488
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_116: -1757732443
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_117: -2085518532
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_118: 1627238536
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_119: 34181355
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_12: -1301770274
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_120: -110793461
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_121: -343064773
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_122: -797765247
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_123: 1636361548
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_124: 826754682
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_125: -716806429
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_126: 237221843
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_127: -1752873354
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_128: -1645555675
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_129: 40312122
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_13: -1618070428
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_130: -1166638325
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_131: 1511876466
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_132: 632043898
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_133: -1667067745
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_134: -1786685772
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_135: 1151516981
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_136: -8492627
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_137: -411296882
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_138: 2015084225
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_139: 1945728071
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_14: 1222366882
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_140: 970939164
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_141: -1350718697
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_142: 287990703
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_143: 812612083
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_144: 1794006905
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_145: -1156129593
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_146: 978755287
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_147: -1177820777
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_148: -401649881
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_149: -26427146
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_15: 799119397
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_150: -105852544
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_151: -870211600
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_152: 1539224436
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_153: 394182377
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_154: 1993516783
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_155: 185736071
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_156: -1320909820
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_157: 131948264
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_158: 2060802111
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_159: 748548351
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_16: -299821828
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_160: -643918613
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_161: 683639178
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_162: 754296415
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_163: 305025148
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_164: 1125122457
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_165: -323645563
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_166: 599849157
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_167: -1422772341
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_168: -193364716
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_169: -1309486240
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_17: 780463360
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_170: 1811679846
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_171: -513937253
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_172: -691910682
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_173: -1724916651
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_174: -1258598035
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_175: -659092225
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_176: -1542140904
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_177: 1958289403
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_178: -480932566
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_179: 480835762
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_18: 601918411
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_180: -1500097046
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_181: 2072405999
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_182: 1706599153
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_183: 1644492693
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_184: -733757267
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_185: -1186034228
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_186: -1424978583
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_187: 510438833
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_188: -1210364333
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_189: -1571330357
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_19: -1299336862
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_190: -326063858
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_191: -1115655226
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_192: 412466916
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_193: 934480041
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_194: 1887064268
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_195: 1084874916
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_196: -395906954
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_197: 557668999
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_198: -285298899
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_199: -349606524
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_2: 1163740768
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_20: 155399900
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_200: 1857015752
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_201: -375552712
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_202: -505169615
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_203: -897083371
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_204: -626453342
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_205: 2059273307
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_206: 276450639
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_207: 1946169419
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_208: -1524827840
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_209: -1232184608
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_21: -645572398
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_210: 77377810
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_211: -2052088682
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_212: -1015337036
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_213: -1478870511
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_214: -102842713
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_215: 1562168159
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_216: 740859138
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_217: 1375623804
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_218: 1299468153
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_219: -1711803276
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_22: 735909775
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_220: -676200089
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_221: -440401510
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_222: -2086565156
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_223: 917944986
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_224: 756891942
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_225: 2144348345
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_226: 747134221
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_227: -936803191
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_228: -1703115978
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_229: 1889289296
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_23: 1683578347
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_230: -88648934
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_231: -1131555145
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_232: 1727575330
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_233: -1929249044
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_234: -302648791
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_235: 1129112829
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_236: 1243606335
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_237: -1604118630
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_238: 1738977301
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_239: -1258715224
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_24: 34383685
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_240: 1125258653
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_241: -767716702
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_242: -821624544
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_243: -1301614375
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_244: 1780082961
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_245: 1839966972
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_246: 203412391
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_247: 1818018017
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_248: 362136412
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_249: -1068843384
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_25: -483382232
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_250: -1167441064
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_251: 431727817
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_252: 637907113
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_253: -1683972755
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_254: 203367850
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_255: 1882460822
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_256: 1741085714
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_257: 1006085173
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_258: -216544952
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_259: 709433176
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_26: 1709239293
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_260: -1260465281
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_261: 1103860455
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_262: -861910321
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_263: -2003556600
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_264: -510837585
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_265: 178412664
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_266: 1919343639
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_267: 1490278796
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_268: 273211577
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_269: 1698317972
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_27: -161589167
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_270: -519417189
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_271: -1732635040
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_272: 861680686
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_273: -806394201
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_274: -314151428
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_275: 814352279
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_276: 123897701
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_277: -691040690
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_278: 2016095709
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_279: -1037475064
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_28: 507072234
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_280: -2074678395
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_281: 1069976125
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_282: -299890772
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_283: -1382223564
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_284: 788060912
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_285: -1343386341
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_286: -711150814
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_287: -1260732493
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_288: 1899779283
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_289: 1105346951
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_29: 207795166
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_290: -1503032861
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_291: 1285572060
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_292: -1220428163
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_293: -58708511
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_294: -1113481607
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_295: 99109044
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_296: -1787298728
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_297: 385018886
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_298: -618904381
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_299: -1540512445
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_3: -166097805
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_30: 1526336726
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_300: -1733602623
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_301: -975664480
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_302: 672375211
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_303: 2000297189
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_304: -1270850560
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_305: -263360548
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_306: 2017031883
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_307: -1304553132
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_308: -1527910284
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_309: 1624727558
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_31: -342476097
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_310: 1110664850
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_311: 2132325507
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_312: -1639845209
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_313: 92591618
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_314: 821283601
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_315: -306994292
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_316: 453847397
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_317: -768922608
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_318: 249145069
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_319: 2021685946
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_32: 1795475282
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_320: -1164357517
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_321: -1559359861
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_322: 130268172
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_323: 1180015716
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_324: 1240742977
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_325: -1629287546
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_326: -626032786
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_327: 1796879416
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_328: -283159793
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_329: 618717732
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_33: -631603737
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_330: -1143628620
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_331: 826562010
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_332: 1230893462
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_333: 1927247381
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_334: -801096687
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_335: 1043550842
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_336: 859258900
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_337: 1126235453
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_338: -737311640
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_339: -1969068016
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_34: -267351796
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_340: 1555598290
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_341: -73432367
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_342: 205828461
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_343: -628771943
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_344: 1886399141
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_345: 847684290
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_346: 1052738331
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_347: -1699846524
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_348: 1795570629
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_349: 1420658685
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_35: -861829624
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_350: 1458317810
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_351: -706055364
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_352: -31337145
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_353: -1894305999
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_354: -1805236410
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_355: -418070043
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_356: -475361856
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_357: 1143808840
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_358: 255175660
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_359: -898473502
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_36: 763777146
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_360: -908884835
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_361: 1604124727
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_362: -267653763
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_363: 1421410722
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_364: 425272821
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_365: 943096031
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_366: -512473676
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_367: -1956985064
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_37: 1070809672
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_38: 407420283
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_39: 1653959383
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_4: -861648100
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_40: -1097071823
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_41: 1615580007
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_42: 1307244716
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_43: -1985219124
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_44: 1020728539
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_45: -286450610
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_46: 18046073
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_47: 253460837
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_48: -1237973525
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_49: 1404073867
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_5: 483115008
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_50: -2093067497
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_51: -899714767
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_52: -617477057
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_53: 854374012
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_54: -1555177440
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_55: -73519512
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_56: -758066459
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_57: -601708400
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_58: 759505666
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_59: -1518135910
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_6: -758456647
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_60: -944582396
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_61: 1435289649
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_62: -1144632203
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_63: 1528172342
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_64: 508619666
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_65: -590375027
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_66: -1901085723
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_67: 1039760517
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_68: -1410540394
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_69: -248576945
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_7: -1100917681
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_70: 707016009
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_71: 956673039
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_72: 313544820
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_73: 1739953980
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_74: -1864069772
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_75: 285033331
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_76: -1591204277
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_77: 1444461374
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_78: -1291543375
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_79: -793892586
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_8: -339595484
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_80: -2134736684
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_81: 1905782712
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_82: 1025976926
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_83: 12156801
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_84: 641229445
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_85: 1707181973
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_86: -950153140
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_87: 1415065172
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_88: 1382417579
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_89: -1105294112
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_9: -2040381496
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_90: -483926984
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_91: 1039522480
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_92: 1807132978
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_93: 1786080806
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_94: -1324397530
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_95: -349680079
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_96: 865272355
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_97: 2134494749
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_98: 1835036100
+      pokemon_tileset_from_public_tiles_by_chaoticcherrycake_d5xdb0y_99: 211920687
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

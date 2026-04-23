@@ -1,0 +1,61 @@
+# =========================
+# Unity generated folders
+# =========================
+[Llámalo obligatorio]
+
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+
+# =========================
+# IDE (Visual Studio, Rider, VSCode)
+# =========================
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Crash reports
+# =========================
+sysinfo.txt
+
+# =========================
+# Unity cache
+# =========================
+MemoryCaptures/
+
+# =========================
+# Addressables (opcional)
+# =========================
+/Assets/AddressableAssetsData/*/*.bin*
+
+# =========================
+# Builds
+# =========================
+*.apk
+*.aab
+*.exe
+*.app
+*.ipa
+
+# =========================
+# Logs
+# =========================
+*.log

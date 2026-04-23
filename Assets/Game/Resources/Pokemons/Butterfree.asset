@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 050418788b051a74b8afef1697348b73, type: 3}
+  m_Name: Butterfree
+  m_EditorClassIdentifier: 
+  name: Butterfree
+  description: 
+  frontSprite: {fileID: -285445354, guid: d49a114d330b59b418bd013ea0d688f1, type: 3}
+  backSprite: {fileID: -172535129, guid: 41def26660328b7438c56234cd4d6590, type: 3}
+  type1: 12
+  type2: 10
+  maxHp: 60
+  attack: 45
+  defense: 50
+  spAttack: 90
+  spDefense: 80
+  speed: 70
+  learnableMoves:
+  - moveBase: {fileID: 11400000, guid: 99fc0f62eb65cfd4e9743076cfc8fbdf, type: 2}
+    level: 1
+  - moveBase: {fileID: 11400000, guid: d3df4a6883c6dd04a91bd7b38b9a2bdf, type: 2}
+    level: 10
+  - moveBase: {fileID: 11400000, guid: a43b141390f0f7f499ff8d5944ca42cc, type: 2}
+    level: 10
+  - moveBase: {fileID: 11400000, guid: 27e33e129034fc44c8d2d0e70ad0df12, type: 2}
+    level: 10
