@@ -160,7 +160,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000072479, y: 61.47}
+  m_AnchoredPosition: {x: 5, y: 65}
   m_SizeDelta: {x: 512, y: 277.49}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &51081770
@@ -5671,6 +5671,7 @@ MonoBehaviour:
   enemyUnit: {fileID: 1060547354}
   dialogBox: {fileID: 1914160467}
   partyScreen: {fileID: 79615041}
+  pokeballSprite: {fileID: 3556898367451677705, guid: b12915afa0e45f449b2900989a9e7d04, type: 3}
 --- !u!4 &702578773
 Transform:
   m_ObjectHideFlags: 0
@@ -6837,7 +6838,7 @@ Canvas:
   m_VertexColorAlwaysGammaSpace: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
-  m_SortingLayerID: 0
+  m_SortingLayerID: 312369471
   m_SortingOrder: 0
   m_TargetDisplay: 0
 --- !u!114 &1408164106 stripped

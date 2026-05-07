@@ -53,3 +53,6 @@ TagManager:
   - name: Player
     uniqueID: 1236098157
     locked: 0
+  - name: Battle
+    uniqueID: 312369471
+    locked: 0

@@ -8,6 +8,14 @@ public class Pokemon
 {
     [SerializeField] PokemonBase _base;
     [SerializeField] int level;
+
+    public Pokemon(PokemonBase pBase, int level)
+    {
+        _base = pBase;
+        level = level;
+        Init();
+    }
+
     public PokemonBase Base { get { return _base; } }
     public int Level { get { return level; } }
 
@@ -70,7 +78,7 @@ public class Pokemon
     {
         int StatVal = Stats[stat];
 
-        //Aplicar mejora de estadísticas
+        //Estadísticas
         int boost = StatsBoosts[stat];
         var boostValues = new float[] { 1f, 1.5f, 2f, 2.5f, 3f, 3.5f, 4f };
 
