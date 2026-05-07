@@ -79,4 +79,62 @@ public class BattleUnit : MonoBehaviour
         sequence.Append(image.transform.DOLocalMoveY(orginalPos.y - 150f, 0.5f));
         sequence.Join(image.DOFade(0, 0.5f));
     }
+
+
+
+    public IEnumerator PlayCaptureAnimation()
+    {
+        Vector3 originalPos = image.transform.localPosition;
+        Vector3 targetPos = originalPos + new Vector3(0, 20f, 0);
+
+        Vector3 originalScale = image.transform.localScale;
+        Vector3 targetScale = new Vector3(0.3f, 0.3f, 1f);
+
+        float time = 0f;
+        float duration = 0.5f;
+
+        Color startColor = image.color;
+        Color endColor = new Color(startColor.r, startColor.g, startColor.b, 0f);
+
+        while (time < duration)
+        {
+            time += Time.deltaTime;
+            float t = time / duration;
+
+            image.transform.localPosition = Vector3.Lerp(originalPos, targetPos, t);
+            image.transform.localScale = Vector3.Lerp(originalScale, targetScale, t);
+            image.color = Color.Lerp(startColor, endColor, t);
+
+            yield return null;
+        }
+    }
+
+
+
+    public IEnumerator PlayBreakOutAnimation()
+    {
+        Vector3 originalPos = image.transform.localPosition;
+        Vector3 targetPos = originalPos + new Vector3(0, 20f, 0);
+
+        Vector3 originalScale = image.transform.localScale;
+        Vector3 targetScale = new Vector3(0.3f, 0.3f, 1f);
+
+        float time = 0f;
+        float duration = 0.5f;
+
+        Color startColor = image.color;
+        Color endColor = new Color(startColor.r, startColor.g, startColor.b, 0f);
+
+        while (time < duration)
+        {
+            time += Time.deltaTime;
+            float t = time / duration;
+
+            image.transform.localPosition = Vector3.Lerp(originalPos, targetPos, t);
+            image.transform.localScale = Vector3.Lerp(originalScale, targetScale, t);
+            image.color = Color.Lerp(startColor, endColor, t);
+
+            yield return null;
+        }
+    }
 }

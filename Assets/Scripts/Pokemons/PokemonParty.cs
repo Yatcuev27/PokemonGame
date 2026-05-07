@@ -14,7 +14,7 @@ public class PokemonParty : MonoBehaviour
 
     private void Start()
     {
-        foreach(var pokemon in pokemons)
+        foreach (var pokemon in pokemons)
         {
             pokemon.Init();
         }
@@ -23,5 +23,17 @@ public class PokemonParty : MonoBehaviour
     public Pokemon GetHealthyPokemon()
     {
         return pokemons.Where(x => x.HP > 0).FirstOrDefault();
+    }
+
+    public void AddPokemon(Pokemon pokemon)
+    {
+        if (pokemons.Count < 6)
+        {
+            pokemons.Add(pokemon);
+        }
+        else
+        {
+            // TODO: Add to the PC once that's implemented
+        }
     }
 }
