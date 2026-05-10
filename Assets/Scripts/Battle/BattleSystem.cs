@@ -29,6 +29,9 @@ public class BattleSystem : MonoBehaviour
     {
         this.playerParty = playerParty;
         this.wildPokemon = wildPokemon;
+
+
+
         StartCoroutine(SetupBattle());
     }
 
@@ -69,7 +72,12 @@ public class BattleSystem : MonoBehaviour
 
     void OpenPartyScreen()
     {
+        Debug.Log("ABRIENDO PARTY SCREEN");
+
         state = BattleState.PartyScreen;
+
+        currentMember = 0;
+
         partyScreen.SetPartyData(playerParty.Pokemons);
         partyScreen.gameObject.SetActive(true);
     }
@@ -77,21 +85,21 @@ public class BattleSystem : MonoBehaviour
     void MoveSelection()
     {
         state = BattleState.MoveSelection;
+
         dialogBox.EnableActionSelector(false);
         dialogBox.EnableDialogText(false);
         dialogBox.EnableMoveSelector(true);
+
+        // Reiniciar selección
+        currentMove = 0;
+
+        // Actualizar datos del ataque
+        dialogBox.UpdateMoveSelection(
+            currentMove,
+            playerUnit.Pokemon.Moves[currentMove]
+        );
     }
 
-    IEnumerator PlayerMove()
-    {
-        state = BattleState.PerformMove;
-
-        var move = playerUnit.Pokemon.Moves[currentMove];
-        yield return RunMove(playerUnit, enemyUnit, move);
-
-        if (state == BattleState.PerformMove)
-            StartCoroutine(EnemyMove());
-    }
 
     IEnumerator EnemyMove()
     {
@@ -101,8 +109,12 @@ public class BattleSystem : MonoBehaviour
         yield return RunMove(enemyUnit, playerUnit, move);
 
         if (state == BattleState.PerformMove)
+        {
+            state = BattleState.ActionSelection;
             ActionSelection();
+        }
     }
+
 
     IEnumerator RunMove(BattleUnit sourceUnit, BattleUnit targetUnit, Move move)
     {
@@ -167,10 +179,21 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator ShowStatusChanges(Pokemon pokemon)
     {
+        if (pokemon == null)
+            yield break;
+
+        if (pokemon.StatusChanges == null)
+            yield break;
+
+        if (dialogBox == null)
+            yield break;
+
         while (pokemon.StatusChanges.Count > 0)
         {
-            var message = pokemon.StatusChanges.Dequeue();
-            yield return dialogBox.TypeDialog(message);
+            string message = pokemon.StatusChanges.Dequeue();
+
+            if (!string.IsNullOrEmpty(message))
+                yield return dialogBox.TypeDialog(message);
         }
     }
 
@@ -204,6 +227,7 @@ public class BattleSystem : MonoBehaviour
 
     public void HandleUpdate()
     {
+        Debug.Log("STATE: " + state);// DEBUG
         if (state == BattleState.ActionSelection)
             HandleActionSelection();
         else if (state == BattleState.MoveSelection)
@@ -234,8 +258,10 @@ public class BattleSystem : MonoBehaviour
         {
             if (currentAction == 0)
                 MoveSelection();
+
             else if (currentAction == 1)
                 StartCoroutine(ThrowPokeball());
+
             else if (currentAction == 2)
                 OpenPartyScreen();
         }
@@ -278,7 +304,38 @@ public class BattleSystem : MonoBehaviour
         currentMember = Mathf.Clamp(currentMember, 0, playerParty.Pokemons.Count - 1);
 
         partyScreen.UpdateMemberSelection(currentMember);
+
+        if (Input.GetKeyDown(KeyCode.Z))
+        {
+            var selectedPokemon = playerParty.Pokemons[currentMember];
+
+            if (selectedPokemon.HP <= 0)
+            {
+                dialogBox.SetDialog("No puedes elegir un Pokémon debilitado");
+                return;
+            }
+
+            if (selectedPokemon == playerUnit.Pokemon)
+            {
+                dialogBox.SetDialog("Ese Pokémon ya está en combate");
+                return;
+            }
+
+            partyScreen.gameObject.SetActive(false);
+
+            StartCoroutine(SwitchPokemon(selectedPokemon));
+        }
+
+        // 🔥 CANCELAR
+        if (Input.GetKeyDown(KeyCode.X))
+        {
+            partyScreen.gameObject.SetActive(false);
+            ActionSelection();
+        }
     }
+
+
+
 
     IEnumerator MovePokeball(Transform obj, Vector3 target)
     {
@@ -436,5 +493,30 @@ public class BattleSystem : MonoBehaviour
         }
 
         return shakeCount;
+    }
+
+    IEnumerator PlayerMove()
+    {
+        state = BattleState.PerformMove;
+
+        var move = playerUnit.Pokemon.Moves[currentMove];
+        yield return RunMove(playerUnit, enemyUnit, move);
+
+        if (state == BattleState.PerformMove)
+            yield return StartCoroutine(EnemyMove());
+    }
+    IEnumerator SwitchPokemon(Pokemon newPokemon)
+    {
+        state = BattleState.Busy;
+
+        playerUnit.Setup(newPokemon);
+
+        dialogBox.SetMoveNames(newPokemon.Moves);
+
+        yield return dialogBox.TypeDialog($"¡Adelante {newPokemon.Base.Name}!");
+
+        yield return new WaitForSeconds(0.5f);
+
+        ActionSelection();
     }
 }

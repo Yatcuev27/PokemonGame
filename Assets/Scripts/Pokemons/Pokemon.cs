@@ -12,7 +12,7 @@ public class Pokemon
     public Pokemon(PokemonBase pBase, int level)
     {
         _base = pBase;
-        level = level;
+        this.level = level;
         Init();
     }
 
@@ -31,6 +31,17 @@ public class Pokemon
 
     public void Init()
     {
+
+        if (_base == null)
+        {
+            Debug.LogError("PokemonBase es NULL");
+            return;
+        }
+
+        if (StatusChanges == null)
+        {
+            StatusChanges = new Queue<string>();
+        }
         // Generate moves
         Moves = new List<Move>();
         foreach(var move in Base.LearnableMoves)

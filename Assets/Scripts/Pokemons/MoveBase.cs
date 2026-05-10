@@ -6,7 +6,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "Move", menuName = "Pokemon/Create new Move")]
 public class MoveBase : ScriptableObject
 {
-    [SerializeField] string name;
+    [SerializeField] string moveName; //POSIBLE CAMBIO
 
     [TextArea]
     [SerializeField] string description;

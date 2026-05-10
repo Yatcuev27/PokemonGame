@@ -5,7 +5,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "Pokemon", menuName = "Pokemon/Create new Pokemon")]
 public class PokemonBase : ScriptableObject
 {
-    [SerializeField] string name;
+   
 
     [TextArea]
     [SerializeField] string description;
@@ -29,9 +29,11 @@ public class PokemonBase : ScriptableObject
 
     [SerializeField] List<LearnableMove> learnableMoves;
 
+    [SerializeField] string pokemonName;
+
     public string Name
     {
-        get { return name; }
+        get { return pokemonName; }
     }
 
     public string Description
