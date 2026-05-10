@@ -27,7 +27,7 @@ public class BattleHud : MonoBehaviour
         levelText.text = "Lvl " + pokemon.Level;
         hpBar.SetHP((float)pokemon.HP / pokemon.MaxHp);
 
-        // ACTUALIZAR ESTADO
+        
         SetStatus(pokemon.StatusId);
     }
 

@@ -326,7 +326,7 @@ public class BattleSystem : MonoBehaviour
             StartCoroutine(SwitchPokemon(selectedPokemon));
         }
 
-        // 🔥 CANCELAR
+        
         if (Input.GetKeyDown(KeyCode.X))
         {
             partyScreen.gameObject.SetActive(false);
@@ -387,7 +387,7 @@ public class BattleSystem : MonoBehaviour
         // Captura visual
         enemyUnit.gameObject.SetActive(false);
 
-        // Caída al suelo
+        // Caída 
         Vector3 fallStart = ball.position;
 
         Vector3 groundPos = new Vector3(

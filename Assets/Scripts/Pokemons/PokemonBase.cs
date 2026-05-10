@@ -148,7 +148,7 @@ public enum Stat
     DefensaSp,
     Velocidad,
 
-    // No son estadisticas reales
+    
     precision,
     Evasion
 }
