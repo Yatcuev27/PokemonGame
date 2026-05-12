@@ -14,31 +14,15 @@ public class GameController : MonoBehaviour
     GameState state;
 
     private void Start()
+
     {
+        state = GameState.FreeRoam;
+
         playerController.OnEncountered += StartBattle;
         battleSystem.OnBattleOver += EndBattle;
     }
 
-    void StartBattle()
-    {
-        state = GameState.Battle;
-        battleSystem.gameObject.SetActive(true);
-        worldCamera.gameObject.SetActive(false);
-
-        var playerParty = playerController.GetComponent<PokemonParty>();
-        var wildPokemon = FindObjectOfType<MapArea>().GetComponent<MapArea>().GetRandomWildPokemon();
-
-        battleSystem.StartBattle(playerParty, wildPokemon);
-    }
-
-    void EndBattle(bool won)
-    {
-        state = GameState.FreeRoam;
-        battleSystem.gameObject.SetActive(false);
-        worldCamera.gameObject.SetActive(true);
-
-
-    }
+    
     private void Update()
     {
         if (state == GameState.FreeRoam)
@@ -49,5 +33,39 @@ public class GameController : MonoBehaviour
         {
             battleSystem.HandleUpdate();
         }
+    }
+
+    void StartBattle()
+    {
+        state = GameState.Battle;
+
+        AudioManager.i.PlayBattleMusic();
+
+        battleSystem.gameObject.SetActive(true);
+        worldCamera.gameObject.SetActive(false);
+
+        var playerParty = playerController.GetComponent<PokemonParty>();
+        var wildPokemon = FindObjectOfType<MapArea>()
+    .GetComponent<MapArea>()
+    .GetRandomWildPokemon();
+
+        if (wildPokemon == null)
+        {
+            Debug.LogError("Wild Pokemon es NULL");
+            state = GameState.FreeRoam;
+            return;
+        }
+
+        battleSystem.StartBattle(playerParty, wildPokemon);
+    }
+
+    void EndBattle(bool won)
+    {
+        state = GameState.FreeRoam;
+
+        AudioManager.i.PlayWorldMusic();
+
+        battleSystem.gameObject.SetActive(false);
+        worldCamera.gameObject.SetActive(true);
     }
 }

@@ -30,7 +30,7 @@ public class BattleSystem : MonoBehaviour
         this.playerParty = playerParty;
         this.wildPokemon = wildPokemon;
 
-
+        AudioManager.i.PlayBattleMusic();
 
         StartCoroutine(SetupBattle());
     }
@@ -59,7 +59,14 @@ public class BattleSystem : MonoBehaviour
     void BattleOver(bool won)
     {
         state = BattleState.BattleOver;
+
         playerParty.Pokemons.ForEach(p => p.OnBattleOver());
+
+        if (won)
+            AudioManager.i.PlayVictoryMusic();
+        else
+            AudioManager.i.PlayWorldMusic();
+
         OnBattleOver(won);
     }
 
@@ -108,11 +115,8 @@ public class BattleSystem : MonoBehaviour
         var move = enemyUnit.Pokemon.GetRandomMove();
         yield return RunMove(enemyUnit, playerUnit, move);
 
-        if (state == BattleState.PerformMove)
-        {
-            state = BattleState.ActionSelection;
+        if (state != BattleState.BattleOver)
             ActionSelection();
-        }
     }
 
 
@@ -419,6 +423,8 @@ public class BattleSystem : MonoBehaviour
 
         if (shakeCount == 4)
         {
+            AudioManager.i.PlayCatchMusic();
+
             yield return dialogBox.TypeDialog($"{enemyUnit.Pokemon.Base.Name} fue capturado!");
 
             playerParty.AddPokemon(enemyUnit.Pokemon);

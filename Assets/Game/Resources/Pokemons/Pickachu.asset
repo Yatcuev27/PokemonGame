@@ -12,7 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 050418788b051a74b8afef1697348b73, type: 3}
   m_Name: Pickachu
   m_EditorClassIdentifier: 
-  name: Pickachu
   description: 
   frontSprite: {fileID: -1825796656, guid: 94027990e29fa964eaf26870bb7aeaf7, type: 3}
   backSprite: {fileID: 1075753904, guid: 183a9d853015e2242900f60d912457a1, type: 3}
@@ -24,6 +23,7 @@ MonoBehaviour:
   spAttack: 50
   spDefense: 50
   speed: 90
+  catchRate: 255
   learnableMoves:
   - moveBase: {fileID: 11400000, guid: 963b9356867f01145ad97de6f96d064e, type: 2}
     level: 4
@@ -31,3 +31,4 @@ MonoBehaviour:
     level: 4
   - moveBase: {fileID: 11400000, guid: 15a03141d42b47846a8aaeb8b1d7cef0, type: 2}
     level: 7
+  pokemonName: Pikachu

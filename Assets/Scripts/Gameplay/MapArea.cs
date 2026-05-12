@@ -28,17 +28,35 @@ public class MapArea : MonoBehaviour
 
     public Pokemon GetRandomWildPokemon()
     {
+        if (wildPokemons.Count == 0)
+        {
+            Debug.LogError("No hay Pokémon salvajes configurados");
+            return null;
+        }
+
         int randVal1 = Random.Range(1, 101);
-        var pokemonRecord = wildPokemons.First(p => randVal1 >= p.chanceLower && randVal1 <= p.chanceUpper);
+
+        var pokemonRecord = wildPokemons.FirstOrDefault(
+            p => randVal1 >= p.chanceLower && randVal1 <= p.chanceUpper
+        );
+
+        if (pokemonRecord == null || pokemonRecord.pokemon == null)
+        {
+            Debug.LogError("Pokémon salvaje inválido");
+            return null;
+        }
 
         var levelRange = pokemonRecord.levelRange;
-        int level = levelRange.y == 0 ? levelRange.x : Random.Range(levelRange.x, levelRange.y + 1);
+
+        int level = levelRange.y == 0
+            ? levelRange.x
+            : Random.Range(levelRange.x, levelRange.y + 1);
 
         var wildPokemon = new Pokemon(pokemonRecord.pokemon, level);
 
         wildPokemon.Init();
-        return wildPokemon;
 
+        return wildPokemon;
     }
 }
 

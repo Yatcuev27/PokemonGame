@@ -12,7 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 050418788b051a74b8afef1697348b73, type: 3}
   m_Name: Bulbasaur
   m_EditorClassIdentifier: 
-  name: Bulbasaur
   description: 
   frontSprite: {fileID: 110620427, guid: de45599fae40e8b4b83bbe8a65e81155, type: 3}
   backSprite: {fileID: 964245949, guid: b1c031851ca833a41810f2a7548286bf, type: 3}
@@ -24,6 +23,7 @@ MonoBehaviour:
   spAttack: 65
   spDefense: 65
   speed: 45
+  catchRate: 255
   learnableMoves:
   - moveBase: {fileID: 11400000, guid: 99fc0f62eb65cfd4e9743076cfc8fbdf, type: 2}
     level: 1
@@ -31,3 +31,4 @@ MonoBehaviour:
     level: 4
   - moveBase: {fileID: 11400000, guid: f406394139c680e41a734b8acbdfd432, type: 2}
     level: 7
+  pokemonName: Bulbasaur

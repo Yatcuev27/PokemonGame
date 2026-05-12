@@ -12,7 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 050418788b051a74b8afef1697348b73, type: 3}
   m_Name: Butterfree
   m_EditorClassIdentifier: 
-  name: Butterfree
   description: 
   frontSprite: {fileID: -285445354, guid: d49a114d330b59b418bd013ea0d688f1, type: 3}
   backSprite: {fileID: -172535129, guid: 41def26660328b7438c56234cd4d6590, type: 3}
@@ -24,6 +23,7 @@ MonoBehaviour:
   spAttack: 90
   spDefense: 80
   speed: 70
+  catchRate: 255
   learnableMoves:
   - moveBase: {fileID: 11400000, guid: 99fc0f62eb65cfd4e9743076cfc8fbdf, type: 2}
     level: 1
@@ -33,3 +33,4 @@ MonoBehaviour:
     level: 10
   - moveBase: {fileID: 11400000, guid: 27e33e129034fc44c8d2d0e70ad0df12, type: 2}
     level: 10
+  pokemonName: Butterfree

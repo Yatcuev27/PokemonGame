@@ -3,8 +3,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+
 public class PlayerController : MonoBehaviour
 {
+
+    private Coroutine moveCoroutine;
     public float moveSpeed;
     public float runSpeed = 8f;
 
@@ -50,10 +53,13 @@ public class PlayerController : MonoBehaviour
                     // velocidad de animación (opcional)
                     animator.speed = Input.GetKey(KeyCode.LeftShift) ? 1.5f : 1f;
 
-                    StartCoroutine(Move(targetPos, currentSpeed));
+                    if (moveCoroutine != null)
+                        StopCoroutine(moveCoroutine);
+
+                    moveCoroutine = StartCoroutine(Move(targetPos, currentSpeed));
                 }
                 else
-                {
+               {
                     isMoving = false;
                 }
             }
@@ -69,7 +75,7 @@ public class PlayerController : MonoBehaviour
     {
         isMoving = true;
 
-        while ((targetPos - transform.position).sqrMagnitude > Mathf.Epsilon)
+        while ((targetPos - transform.position).sqrMagnitude > 0.001f)
         {
             transform.position = Vector3.MoveTowards(transform.position, targetPos, speed * Time.deltaTime);
             yield return null;
@@ -100,6 +106,19 @@ public class PlayerController : MonoBehaviour
                 OnEncountered?.Invoke();
             }
         }
+    }
+
+    public void StopMovement()
+    {
+        if (moveCoroutine != null)
+        {
+            StopCoroutine(moveCoroutine);
+            moveCoroutine = null;
+        }
+
+        isMoving = false;
+
+        animator.SetBool("isMoving", false);
     }
 }
 

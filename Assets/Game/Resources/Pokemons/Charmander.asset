@@ -12,7 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 050418788b051a74b8afef1697348b73, type: 3}
   m_Name: Charmander
   m_EditorClassIdentifier: 
-  name: Charmander
   description: 
   frontSprite: {fileID: -1686609147, guid: 16844fb17799964479056524bbde61f0, type: 3}
   backSprite: {fileID: -1970848156, guid: f28515b2ce3ad8b4f8b8eec57068ee6b, type: 3}
@@ -24,6 +23,7 @@ MonoBehaviour:
   spAttack: 60
   spDefense: 50
   speed: 65
+  catchRate: 255
   learnableMoves:
   - moveBase: {fileID: 11400000, guid: 81db1a81f3e29cd45930924ffc0c083a, type: 2}
     level: 1
@@ -31,3 +31,4 @@ MonoBehaviour:
     level: 4
   - moveBase: {fileID: 11400000, guid: 7f0751625f3a8ae4a88363376cb3371c, type: 2}
     level: 7
+  pokemonName: Charmander
